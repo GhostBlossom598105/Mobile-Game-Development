@@ -1018,7 +1018,7 @@ GameObject:
   - component: {fileID: 979442719}
   - component: {fileID: 979442718}
   m_Layer: 0
-  m_Name: Triangle
+  m_Name: Spike
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
