@@ -3,8 +3,6 @@ using UnityEngine;
 public class Collectable : MonoBehaviour
 {
 
-
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,6 +19,7 @@ public class Collectable : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
+            StarsCollected.Instance.AddStar();
             Destroy(gameObject);
         }
     }
