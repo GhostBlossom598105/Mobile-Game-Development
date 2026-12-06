@@ -18,6 +18,7 @@ public class Obstacle_Hit : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
+            Score.Instance.gameOver();
             Destroy(other.gameObject);
         }
     }
