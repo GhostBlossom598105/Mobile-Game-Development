@@ -1,5 +1,6 @@
 using UnityEngine.SceneManagement;
 using UnityEngine;
+using Debug = UnityEngine.Debug;
 
 public class Change_Scene : MonoBehaviour
 {
@@ -13,5 +14,17 @@ public class Change_Scene : MonoBehaviour
     {
         SceneManager.LoadScene("TitleScreen");
     }
+
+    public void NextLevelChangeScene()
+    {
+        Debug.Log("Next Level");
+        //SceneManager.LoadScene("SampleLevel2");
+    }
+
+    public void ReplayLevel()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
 
 }
