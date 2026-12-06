@@ -842,6 +842,7 @@ GameObject:
   - component: {fileID: 434706350}
   - component: {fileID: 434706352}
   - component: {fileID: 434706353}
+  - component: {fileID: 434706354}
   m_Layer: 0
   m_Name: Game_Operator
   m_TagString: Untagged
@@ -909,6 +910,23 @@ MonoBehaviour:
   Star2: {fileID: 1357253860}
   Star3: {fileID: 279065603}
   ColourStar: {fileID: -4063024848493228015, guid: e422f73bcade84a4d9e2548db57a36f8, type: 3}
+  StarsCollectedCount: 0
+--- !u!114 &434706354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 434706349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 340efd368d262fc4f96bf06eafc63d4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  Star1: {fileID: 1727189479}
+  Star2: {fileID: 7936018}
+  Star3: {fileID: 907347481}
+  CollectedStars: {fileID: -4063024848493228015, guid: e422f73bcade84a4d9e2548db57a36f8, type: 3}
 --- !u!1 &467139190
 GameObject:
   m_ObjectHideFlags: 0
@@ -4652,11 +4670,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 7109481496720290774, guid: c6a805fef7d889943aeeaeac35b0264c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.31
       objectReference: {fileID: 0}
     - target: {fileID: 7109481496720290774, guid: c6a805fef7d889943aeeaeac35b0264c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.59
+      value: 1.41
       objectReference: {fileID: 0}
     - target: {fileID: 7109481496720290774, guid: c6a805fef7d889943aeeaeac35b0264c, type: 3}
       propertyPath: m_LocalPosition.z

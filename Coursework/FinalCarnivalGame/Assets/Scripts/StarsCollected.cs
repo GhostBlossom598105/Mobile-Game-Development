@@ -12,7 +12,7 @@ public class StarsCollected : MonoBehaviour
 
     public Sprite ColourStar;
 
-    private int StarsCollectedCount = 0;
+    public int StarsCollectedCount = 0;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

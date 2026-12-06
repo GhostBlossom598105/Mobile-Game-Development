@@ -33,6 +33,7 @@ public class Score : MonoBehaviour
     public void levelPassed()
     {
         levelPassedScreen.SetActive(true);
+        CompleteStars.Instance.levelComplete();
     }
 
     public void gameOver()
