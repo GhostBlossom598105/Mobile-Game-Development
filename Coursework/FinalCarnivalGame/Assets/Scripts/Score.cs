@@ -6,11 +6,7 @@ using TMPro;
 public class Score : MonoBehaviour
 {
 
-    public GameObject gameOverOverlay;
-    public GameObject gameOverText;
-    public GameObject gameOverButton;
-    public GameObject gameOverScore;
-    public TMP_Text gameOverScore_UI;
+    public GameObject gameOverScreen;
 
     public static Score Instance;
 
@@ -23,10 +19,7 @@ public class Score : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        gameOverButton.SetActive(false);
-        gameOverOverlay.SetActive(false);
-        gameOverText.SetActive(false);
-        gameOverScore.SetActive(false);
+        gameOverScreen.SetActive(false);
         Ball_Score = 0;
         Score_UI.text = "Score: " + Ball_Score;
     }
@@ -43,11 +36,14 @@ public class Score : MonoBehaviour
         Score_UI.text = "Score: " + Ball_Score;
     }
 
+    public void levelPassed()
+    {
+
+    }
+
     public void gameOver()
     {
-        gameOverButton.SetActive(true);
-        gameOverOverlay.SetActive(true);
-        gameOverText.SetActive(true);
+        gameOverScreen.SetActive(true);
     }
 
     private void Awake()

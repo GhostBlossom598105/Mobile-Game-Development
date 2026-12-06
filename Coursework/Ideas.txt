@@ -8,4 +8,11 @@ SFX
 Music
 Pixel art made on aesprite(?)
 
-Levels:
+Feedback
+
+Effects when hitting goal/obstacle/collectable
+Rating system for collectables (3 stars, 2 stars, etc.)
+Gyro controls(?)
+Tutorial
+Assets
+Cosmetics
