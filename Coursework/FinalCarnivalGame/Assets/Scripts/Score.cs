@@ -7,6 +7,7 @@ public class Score : MonoBehaviour
 {
 
     public GameObject gameOverScreen;
+    public GameObject levelPassedScreen;
 
     public static Score Instance;
 
@@ -20,8 +21,7 @@ public class Score : MonoBehaviour
     void Start()
     {
         gameOverScreen.SetActive(false);
-        Ball_Score = 0;
-        Score_UI.text = "Score: " + Ball_Score;
+        levelPassedScreen.SetActive(false);
     }
 
     // Update is called once per frame
@@ -30,15 +30,9 @@ public class Score : MonoBehaviour
 
     }
 
-    public void addScore()
-    {
-        Ball_Score++;
-        Score_UI.text = "Score: " + Ball_Score;
-    }
-
     public void levelPassed()
     {
-
+        levelPassedScreen.SetActive(true);
     }
 
     public void gameOver()
