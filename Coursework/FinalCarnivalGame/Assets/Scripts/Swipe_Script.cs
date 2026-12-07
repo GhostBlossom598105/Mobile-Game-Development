@@ -24,6 +24,12 @@ public class Swipe_Script : MonoBehaviour
 
     void Update()
     {
+
+        if (Time.timeScale == 0f)
+        {
+            isDragging = false;
+            return;
+        }
         if (swipeNum > maxSwipes)
         {
             Score.Instance.gameOver();
@@ -69,7 +75,6 @@ public class Swipe_Script : MonoBehaviour
 
     void ThrowBall()
     {
-
         Vector2 direction = endPos - startPos;
 
         rb.linearVelocity = Vector2.zero;
