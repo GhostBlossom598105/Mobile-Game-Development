@@ -4,23 +4,25 @@ public class SpawnBall : MonoBehaviour
 {
     public static SpawnBall Instance;
 
-
     public GameObject ballPrefab;
+
+    public GameObject ball;
 
 
     private void Start()
     {
-        ballSpawn();
+
     }
 
     public void ballSpawn()
     {
-        Instantiate(ballPrefab);
+        ball = Instantiate(ballPrefab);
     }
 
     private void Awake()
     {
         Instance = this;
+        ballSpawn();
     }
 
 }
