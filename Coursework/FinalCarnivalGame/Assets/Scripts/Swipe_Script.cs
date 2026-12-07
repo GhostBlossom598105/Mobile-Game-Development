@@ -24,7 +24,7 @@ public class Swipe_Script : MonoBehaviour
 
     void Update()
     {
-        if (swipeNum >= maxSwipes)
+        if (swipeNum > maxSwipes)
         {
             Score.Instance.gameOver();
         }
@@ -33,7 +33,7 @@ public class Swipe_Script : MonoBehaviour
 
 
         // This section of code is for testing on my PC as it was much easier for me to test on PC then go to phone rather than constantly switching between the two.
-        if (Mouse.current != null)
+        if (Mouse.current != null && swipeNum <= maxSwipes)
         {
             if (Mouse.current.leftButton.wasPressedThisFrame) //This registers where the mouse was when it was initially pressed
             {
@@ -49,7 +49,7 @@ public class Swipe_Script : MonoBehaviour
         }
 
         // This section of code is for gameplay on a Phone instead of PC
-        if (Touchscreen.current != null) //This will check whether a touchscreen is available
+        if (Touchscreen.current != null && swipeNum <= maxSwipes) //This will check whether a touchscreen is available
         {
             var touch = Touchscreen.current.primaryTouch; //
 
