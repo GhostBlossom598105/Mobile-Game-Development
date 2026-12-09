@@ -15,6 +15,7 @@ public class PauseGame : MonoBehaviour
 
     public void Pause()
     {
+        Handheld.Vibrate();
         pauseMenuUI.SetActive(true);
         pauseButton.SetActive(false);
 

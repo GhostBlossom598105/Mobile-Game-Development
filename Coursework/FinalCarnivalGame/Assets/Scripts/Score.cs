@@ -6,6 +6,7 @@ using TMPro;
 public class Score : MonoBehaviour
 {
 
+    public bool vibrationEnabled = true;
     public GameObject gameOverScreen;
     public GameObject levelPassedScreen;
 
@@ -15,7 +16,6 @@ public class Score : MonoBehaviour
     public TMP_Text Ball_UI;
 
     public int Balls;
-    private int Ball_Score;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
