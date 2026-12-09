@@ -18,6 +18,10 @@ public class Obstacle_Hit : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
+            if (Score.Instance.vibrationEnabled == true)
+            {
+                Handheld.Vibrate();
+            }
             Score.Instance.gameOver();
             Destroy(other.gameObject);
         }
