@@ -53,6 +53,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level 1 - 20/Level_10.unity
     guid: 9c34a208529285a459eab1d6a55b9da8
+  - enabled: 1
+    path: Assets/Scenes/EndOfDemo.unity
+    guid: 33ee6029eb09f3e49af7c03dd13c15f1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

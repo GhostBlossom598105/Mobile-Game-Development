@@ -40,5 +40,9 @@ public class Change_Scene : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
+    public void endOfDemo()
+    {
+        SceneManager.LoadScene("EndOfDemo");
+    }
 
 }

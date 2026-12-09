@@ -30,4 +30,12 @@ public class PauseGame : MonoBehaviour
         Time.timeScale = 1f;
     }
 
+    private void OnApplicationPause(bool pause)
+    {
+        if (pause == true)
+        {
+            Pause();
+        }
+    }
+
 }
