@@ -30,7 +30,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Level 1 - 20/Level_2.unity
     guid: ccd62abce2505ad49b7b0773a5cac5fb
   - enabled: 1
-    path: Assets/Scenes/Level 1 - 20/Level_3.unity
+    path: Assets/Scenes/Level 1 - 20/Level_6.unity
     guid: 142394cc20795d947b6d40efbfbe1de1
   - enabled: 1
     path: Assets/Scenes/Level 1 - 20/Level_4.unity
@@ -39,7 +39,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Level 1 - 20/Level_5.unity
     guid: 530500713eca74d4fb1c1ec36863bed5
   - enabled: 1
-    path: Assets/Scenes/Level 1 - 20/Level_6.unity
+    path: Assets/Scenes/Level 1 - 20/Level_3.unity
     guid: dd52dba7f0840fd43800cafa84b3b94d
   - enabled: 1
     path: Assets/Scenes/Level 1 - 20/Level_7.unity
