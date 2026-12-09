@@ -3710,6 +3710,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   ballPrefab: {fileID: 2946796299435202409, guid: 249ec905dbbfd044b97f34fe212e1163, type: 3}
   ball: {fileID: 0}
+  spawnPoint: {fileID: 467139191}
 --- !u!1 &1097080346
 GameObject:
   m_ObjectHideFlags: 0

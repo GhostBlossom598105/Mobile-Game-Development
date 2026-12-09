@@ -8,7 +8,7 @@ public class Change_Scene : MonoBehaviour
 
     public void MenuChangeScene()
     {
-        SceneManager.LoadScene("Tutorial");
+        SceneManager.LoadScene("Tutorial_1");
     }
 
     public void GameChangeScene()
