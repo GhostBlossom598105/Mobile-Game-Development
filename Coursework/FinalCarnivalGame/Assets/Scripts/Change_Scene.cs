@@ -1,13 +1,14 @@
 using UnityEngine.SceneManagement;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
+using UnityEngine.Rendering;
 
 public class Change_Scene : MonoBehaviour
 {
 
     public void MenuChangeScene()
     {
-        SceneManager.LoadScene("SampleLevel");
+        SceneManager.LoadScene("Tutorial");
     }
 
     public void GameChangeScene()
@@ -15,10 +16,23 @@ public class Change_Scene : MonoBehaviour
         SceneManager.LoadScene("TitleScreen");
     }
 
+    public void ChangeSceneFromTutorial()
+    {
+         SceneManager.LoadScene("Level_1");
+    }
+
+
     public void NextLevelChangeScene()
     {
         Debug.Log("Next Level");
-        //SceneManager.LoadScene("SampleLevel2");
+
+        string currentScene = SceneManager.GetActiveScene().name;
+
+        int currentLevel = int.Parse(currentScene.Replace("Level_", ""));
+
+        int nextLevel = currentLevel + 1;
+
+        SceneManager.LoadScene("Level_" + nextLevel);
     }
 
     public void ReplayLevel()
